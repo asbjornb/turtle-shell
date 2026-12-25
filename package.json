@@ -1,0 +1,26 @@
+{
+  "name": "turtle-shell",
+  "version": "1.0.0",
+  "description": "A mobile-first 3D simulator for ComputerCraft-style mining turtles",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "test": "node build.mjs --test && node dist-test/run.mjs"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.20.4",
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/legacy-modes": "^6.5.5",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.5",
+    "@fontsource/jersey-15": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@lezer/highlight": "^1.2.5",
+    "esbuild": "^0.28.2",
+    "fengari": "^0.1.5",
+    "three": "^0.188.0"
+  }
+}
